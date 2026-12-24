@@ -1,0 +1,47 @@
+name: Compilar para iOS
+
+on:
+  push:
+    paths: ['cof-port.zip', '.github/workflows/compilar-ios.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios
+  cancel-in-progress: true
+
+jobs:
+  ios:
+    runs-on: macos-latest
+    timeout-minutes: 60
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v6
+      - name: Descomprimir el port
+        run: |
+          mkdir -p "$RUNNER_TEMP/port" "$RUNNER_TEMP/work"
+          unzip -q cof-port.zip -d "$RUNNER_TEMP/port"
+      - name: Recuperar SDL3 ya compilado
+        uses: actions/cache@v6
+        with:
+          path: ${{ runner.temp }}/work/sdl
+          key: sdl3-3.4.18-${{ runner.os }}-${{ runner.arch }}
+      - name: Compilar
+        run: bash "$RUNNER_TEMP/port/port/ci/build_ios.sh" "$RUNNER_TEMP/port" "$RUNNER_TEMP/work"
+      - name: Guardar el .ipa
+        if: success()
+        uses: actions/upload-artifact@v7
+        with:
+          name: CryOfFear-iOS
+          path: ${{ runner.temp }}/work/artifacts/CryOfFear.ipa
+          retention-days: 7
+      - name: Guardar los registros
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: registros
+          path: ${{ runner.temp }}/work/artifacts/*.txt
+          if-no-files-found: ignore
+          retention-days: 7
