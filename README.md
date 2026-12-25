@@ -13,6 +13,8 @@ Port no oficial de **Cry of Fear** (versión 1.6a de Steam) para iPhone, sin jai
 |---|---|
 | Menús originales, sonido, guardar partida | Funciona en un iPhone 18 Pro con LiveContainer |
 | Asignar y combinar armas con el táctil | Hecho, falta confirmarlo en el iPhone |
+| Escribir usuario y contraseña en el ordenador del juego | Hecho, falta confirmarlo en el iPhone |
+| Mando (PlayStation, Xbox y otros) | Hecho, falta confirmarlo en el iPhone |
 | Haz de la linterna, cielos en 3D, blanco y negro, desenfoque | Hecho, falta confirmarlo en el iPhone |
 | Límite de 60 fps para ahorrar batería | Hecho, falta confirmarlo en el iPhone |
 | Juego incluido dentro del .ipa | Herramienta hecha, falta confirmarla |
@@ -53,6 +55,29 @@ Ese .ipa contiene los archivos del juego: es solo para tu uso personal. No lo su
 ### Actualizar
 
 Instala el .ipa nuevo **encima** de la app, sin borrarla, para conservar tus partidas.
+
+## Teclado
+
+En el ordenador del juego el teclado sale solo. Si lo cierras, toca la casilla del usuario o la de la contraseña para que vuelva.
+
+## Mando
+
+Empareja el mando por Bluetooth con el iPhone. Los botones táctiles se esconden al usarlo y vuelven al tocar la pantalla.
+
+| Mando de Xbox | Mando de PlayStation | En el juego | En menús y paneles |
+|---|---|---|---|
+| Palancas | Palancas | Andar y mirar | Mover el cursor |
+| A | Cruz | Saltar | Pulsar |
+| B | Círculo | Agacharse | Cerrar |
+| X | Cuadrado | Recargar | |
+| Y | Triángulo | Usar | |
+| RT / LT | R2 / L2 | Atacar / ataque secundario | |
+| LB / RB | L1 / R1 | Correr / esquivar | |
+| Cruceta arriba | Cruceta arriba | Linterna | Cursor lento |
+| Cruceta izquierda, abajo, derecha | Igual | Accesos rápidos 1, 2 y 3 | Cursor lento |
+| Pulsar palanca izquierda / derecha | L3 / R3 | Documentos / golpe | |
+| Vista | Create o Share | Inventario | Cerrar el inventario |
+| Menú | Options | Menú de pausa | |
 
 ## Controles del inventario
 
