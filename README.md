@@ -4,8 +4,7 @@ Port no oficial de **Cry of Fear** (versión 1.6a de Steam) para iPhone, sin jai
 
 > [!IMPORTANT]
 > Este repositorio no incluye el juego. Necesitas tu propia copia de Cry of Fear, que es gratuita en [Steam](https://store.steampowered.com/app/223710/).
->
-> El repositorio debe seguir siendo **privado**: el código reconstruido de Cry of Fear no tiene licencia para redistribuirse.
+
 
 ## Estado
 
