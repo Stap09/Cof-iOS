@@ -11,12 +11,12 @@ Port no oficial de **Cry of Fear** (versión 1.6a de Steam) para iPhone, sin jai
 | Parte | Estado |
 |---|---|
 | Menús originales, sonido, guardar partida | Funciona en un iPhone 18 Pro con LiveContainer |
-| Asignar y combinar armas con el táctil | Hecho, falta confirmarlo en el iPhone |
-| Escribir usuario y contraseña en el ordenador del juego | Hecho, falta confirmarlo en el iPhone |
+| Asignar y combinar armas con el táctil | Funciona en un iPhone 18 Pro con LiveContainer |
+| Escribir usuario y contraseña en el ordenador del juego | Funciona en un iPhone 18 Pro con LiveContainer |
 | Mando (PlayStation, Xbox y otros) | Hecho, falta confirmarlo en el iPhone |
-| Haz de la linterna, cielos en 3D, blanco y negro, desenfoque | Hecho, falta confirmarlo en el iPhone |
-| Límite de 60 fps para ahorrar batería | Hecho, falta confirmarlo en el iPhone |
-| Juego incluido dentro del .ipa | Herramienta hecha, falta confirmarla |
+| Haz de la linterna, cielos en 3D, blanco y negro, desenfoque | Funciona parcialmente |
+| Límite de 60 fps para ahorrar batería | Hecho |
+| Juego incluido dentro del .ipa | Funciona en un iPhone 18 Pro con LiveContainer |
 | Relieve y detalle de texturas, foto del móvil | Pendiente |
 
 ## Qué necesitas
